@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Langit Candra Buana | Galaxy Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&amp;family=Space+Grotesk:wght@500;600&amp;display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Canvas for Stars -->
+    <canvas id="stars-canvas"></canvas>
+    
+    <!-- Nebula Background Overlay -->
+    <div class="nebula"></div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-content">
+            <div class="logo">LCB</div>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content glass-card">
+            <div class="cosmic-title">
+                <h1>Langit Candra Buana</h1>
+                <p class="subtitle">Exploring the cosmos of design &amp; code</p>
+            </div>
+            <div class="hero-actions">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <div class="arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="glass-card about-card">
+                <h2>About Me</h2>
+                <div class="about-content">
+                    <p>I'm Langit Candra Buana, a passionate frontend developer and creative technologist based in the digital cosmos. With a love for blending technology and artistry, I craft immersive digital experiences that feel like journeys through the stars.</p>
+                    <p>Specializing in modern web technologies, interactive animations, and stunning UI/UX design, I transform ideas into breathtaking realities.</p>
+                    
+                    <div class="skills">
+                        <div class="skill">Three.js</div>
+                        <div class="skill">WebGL</div>
+                        <div class="skill">GSAP</div>
+                        <div class="skill">React</div>
+                        <div class="skill">Tailwind</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Cosmic Projects</h2>
+            <div class="projects-grid">
+                <div class="glass-card project-card">
+                    <div class="project-header">
+                        <h3>Nebula Explorer</h3>
+                        <span class="tag">Interactive 3D</span>
+                    </div>
+                    <p>A breathtaking 3D galaxy explorer built with Three.js featuring real-time particle simulations and procedural star fields.</p>
+                    <div class="project-links">
+                        <a href="#" class="project-link">Live Demo</a>
+                        <a href="#" class="project-link">GitHub</a>
+                    </div>
+                </div>
+                
+                <div class="glass-card project-card">
+                    <div class="project-header">
+                        <h3>Stellar Dashboard</h3>
+                        <span class="tag">UI/UX</span>
+                    </div>
+                    <p>Glassmorphic analytics dashboard with smooth animations and cosmic data visualizations for space agencies.</p>
+                    <div class="project-links">
+                        <a href="#" class="project-link">Live Demo</a>
+                        <a href="#" class="project-link">GitHub</a>
+                    </div>
+                </div>
+                
+                <div class="glass-card project-card">
+                    <div class="project-header">
+                        <h3>Void Protocol</h3>
+                        <span class="tag">WebGL</span>
+                    </div>
+                    <p>An experimental WebGL experience simulating black hole accretion disks with realistic gravitational lensing effects.</p>
+                    <div class="project-links">
+                        <a href="#" class="project-link">Live Demo</a>
+                        <a href="#" class="project-link">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="glass-card contact-card">
+                <h2>Let's Connect Across the Stars</h2>
+                <p>Ready to collaborate on your next cosmic project? Reach out and let's create something extraordinary together.</p>
+                
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Transmission</button>
+                </form>
+                
+                <div class="social-links">
+                    <a href="#">Twitter</a>
+                    <a href="#">LinkedIn</a>
+                    <a href="#">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Langit Candra Buana • Made with cosmic energy</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
